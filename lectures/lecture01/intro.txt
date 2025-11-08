@@ -1,0 +1,14 @@
+Data Mining - Lecture 1
+Classification
+
+Welcome to data mining! Enjoy it bud.
+The goal of this set of notes is to give you an interactive  environment to learn
+the concepts of data mining with. I will always assume that the notes have already
+been read, and general knowledge is assumed.
+I however hope this can be useful as a revision resource, and a brief overview will
+always be given.
+TODO in my dream world at the end of each overview, you will be presented with a 
+dataset which you can execute functions on. Every function is always available in
+every lecture. You can use them freely in any chapter and type help to see a list
+of available commands.
+

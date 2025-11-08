@@ -1,0 +1,15 @@
+Section 1: Bayes classifiers
+Prior probability is the normal way of calculating the odds of something. You will
+be presented a list of items, and divide the count of instances of your desired object,
+and divide that by the total count.
+Conditional probability is the probability of something, only considering objects with
+a particular value in common.
+ ______________   Take this table for example. What is the probability of a randomly
+|Name  |Age|Sex|  selected person being a man? Naturally the answer is 60%. 3/5.
+|Sean  | 23|  M|  Now consider we want to know the probability of selecting a 23 year
+|Ava   | 23|  F|  old, assuming we've already picked a man. Well there are 3 men, and
+|Claire| 21|  F|  2 of which are 23. Therefore our answer is 66.6%. 2/3.
+|Luke  | 25|  M|  The second probability is read aloud as "The probabilty of choosing
+|Mark  | 23|  M|  a 23 year old student, given th student is 23. P(23|M). There is 
+ ‾‾‾‾‾‾‾‾‾‾‾‾‾‾   a formula we can use if we are only given decimal probability values
+ 
